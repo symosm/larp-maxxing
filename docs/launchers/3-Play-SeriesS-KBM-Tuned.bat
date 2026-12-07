@@ -54,13 +54,13 @@ set "LARP_PRELOAD_THREADS=medium"
 set "LARP_RESOLUTION=1440p"
 set "LARP_FRAME_RATE=30"
 set "LARP_UPSCALER=dlss"
-set "LARP_UPSCALER_SCALE=performance"
+set "LARP_UPSCALER_SCALE=quality"
 set "LARP_FRAME_GENERATOR=dlss"
 set "LARP_FRAME_GENERATION=2x"
 set "LARP_REFLEX=on"
 set "LARP_SKIP_INTRO=1"
 
-echo Starting Larp (Series S, Keyboard + Mouse, tuned: 30 fps + DLSS Perf + 2x FG + Reflex)...
+echo Starting Larp (Series S, Keyboard + Mouse, tuned: 30 fps + DLSS Quality + 2x FG + Reflex)...
 echo Game:     %LARP_GAME_DIR%
 echo Mode:     Keyboard + Mouse (PC key prompts, direct 1:1 mouse, keyboard driving)
 echo Data:     %LARP_DATA_DIR%
