@@ -20,6 +20,7 @@ Copy the `.bat` files from this folder into the root of your `Larp\` folder, the
 | `3-Play-SeriesS-KBM-Tuned.bat` | Series S | `LARP_CONTROLS=mnk` | PC key caps (`LARP_PROMPTS=keys`) | Same as `3-Play-SeriesS-KBM.bat`, tuned for CPU-bound 6-core PCs with RTX 40/50: 1440p, 30 fps cap, DLSS Quality, 2x DLSS frame generation, Reflex on, intro skipped |
 | `4-Play-SeriesS-Gamepad-Xbox.bat` / `4-Play-SeriesX-Gamepad-Xbox.bat` | Series S / X | `LARP_CONTROLS=pad` | Xbox (`A/B/X/Y`, `LARP_PROMPTS=xbox`) | Pure gamepad mode, mouse cursor stays free |
 | `4-Play-SeriesS-Gamepad-Xbox-Tuned.bat` | Series S | `LARP_CONTROLS=pad` | Xbox (`A/B/X/Y`, `LARP_PROMPTS=xbox`) | Same as `4-Play-SeriesS-Gamepad-Xbox.bat`, with the tuned settings of `3-Play-SeriesS-KBM-Tuned.bat` |
+| `4-Play-SeriesS-Gamepad-Xbox-Max.bat` | Series S | `LARP_CONTROLS=pad` | Xbox (`A/B/X/Y`, `LARP_PROMPTS=xbox`) | `4-Play-SeriesS-Gamepad-Xbox-Tuned.bat` plus `LARP_CROWD_DENSITY=0.5` and `LARP_TRAFFIC_DENSITY=0.5` (needs the crowd/traffic sliders, larpcity/larp#2563) |
 | `5-Play-SeriesS-Gamepad-PS.bat` / `5-Play-SeriesX-Gamepad-PS.bat` | Series S / X | `LARP_CONTROLS=pad` | PlayStation (`LARP_PROMPTS=playstation`) | Native DualSense / DualShock 4 over USB & Bluetooth (no DS4Windows needed) + `LARP_DS_TRIGGERS=1` adaptive triggers |
 | `5-Play-SeriesS-Gamepad-PS-Tuned.bat` | Series S | `LARP_CONTROLS=pad` | PlayStation (`LARP_PROMPTS=playstation`) | Same as `5-Play-SeriesS-Gamepad-PS.bat`, with the tuned settings of `3-Play-SeriesS-KBM-Tuned.bat` (needs `bin\SDL3.dll`) |
 
